@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --white: hsl(0, 0%, 100%);
+    --stone-100: hsl(30, 54%, 90%);
+    --stone-150: hsl(30, 18%, 87%);
+    --stone-600: hsl(30, 10%, 34%);
+    --stone-900: hsl(24, 5%, 18%);
+    --brown-800: hsl(14, 45%, 36%);
+    --rose-800: hsl(332, 51%, 32%);
+    --rose-50: hsl(330, 100%, 98%);
+    --font-serif: 'Young Serif', serif;
+    --font-sans: 'Outfit', sans-serif;
+}
+
+body {
+    background-color: var(--stone-100);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-sans);
+    color: var(--stone-600);
+    padding: 120px 20px;
+}
+
+.card {
+    
+    background-color: var(--white);
+    min-width: 384px;
+    max-width: 736px;
+    padding: 40px;
+    border-radius: 24px;
+}
+
+.card__image{
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+
+.card__title {
+    font-family: var(--font-serif);
+    color: var(--stone-900);
+    font-size: 2.5rem;
+    margin-bottom: 24px;
+}
+
+.card__prep{
+    background-color: var(--rose-50);
+    padding: 28px;
+    border-radius: 12px;
+    margin: 32px 0px;
+}
+
+.card__prep-title {
+    color: var(--rose-800);
+    font-size: 1.25rem;
+    margin-bottom: 16px;
+}
+
+.card__prep-list {
+    list-style-type: disc;
+    padding-left: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card__prep-list li {
+    padding-left: 12px;
+    margin-bottom: 8px;
+}
+
+.card__prep-list li::marker {
+    color: var(--rose-800);
+    font-size: 0.8rem;
+}
+
+.card__section-title{
+    color: var(--brown-800);
+    font-family: var(--font-serif);
+    margin-bottom: 24px;
+}
+
+
+.card__list {
+    list-style-position: outside;
+    margin-left: 24px;            
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+
+.card__list li {
+    padding-left: 16px; 
+}
+
+
+.card__list--dots li::marker {
+    color: var(--brown-800);
+    font-size: 0.8rem; 
+}
+
+.card__list--numbers li::marker {
+    color: var(--brown-800);
+    font-weight: 700;  
+    font-family: var(--font-sans);
+}
+
+.card__divider {
+    border: 0;
+    border-top: 1px solid var(--stone-150);
+    margin: 30px 0px;
+    width: 100%;
+}
+
+.card__table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 24px;
+}
+
+.card__table td {
+    padding: 12px 32px;
+    border-bottom: 1px solid var(--stone-150);
+}
+
+.card__table tr:last-child td{
+    border-bottom: none;
+}
+
+.card__table-value{
+    color: var(--brown-800);
+    font-weight: 700;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
